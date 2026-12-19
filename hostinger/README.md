@@ -1,8 +1,8 @@
 # Putting the V V Industry site on Hostinger with a GoDaddy domain
 
 `vv-industry-hostinger.zip` is the finished website, ready to upload. The links have been
-adjusted to work at the root of your own domain (e.g. `https://yourdomain.com/`),
-instead of the GitHub preview address. Replace `yourdomain.com` below with your real domain.
+adjusted to work at the root of your own domain (e.g. `https://vvindustry.in/`),
+instead of the GitHub preview address.
 
 ---
 
@@ -10,7 +10,7 @@ instead of the GitHub preview address. Replace `yourdomain.com` below with your 
 
 1. Log in to **hPanel** (hpanel.hostinger.com) → **Websites** → **Add website**.
 2. Choose **Empty PHP/HTML website** (or "Skip, I'll start with an empty website"). Do **not** pick WordPress or the Website Builder.
-3. When asked for a domain, pick **Use an existing domain** and type `yourdomain.com`.
+3. When asked for a domain, pick **Use an existing domain** and type `vvindustry.in`.
 4. Hostinger will then show you **nameservers** (usually `ns1.dns-parking.com` and `ns2.dns-parking.com`). Keep this page open.
 
 ## Step 2: Upload the files
@@ -47,7 +47,7 @@ re-created in Hostinger's DNS Zone Editor, or email will stop. If you have domai
 1. In hPanel, open the website → **Dashboard / Plan details** and copy the **IP address** of the hosting.
 2. In GoDaddy → your domain → **DNS** → **DNS Records**:
    - Edit the **A** record with name **@** → set the value to the Hostinger IP. Delete any other `@` A records (e.g. "Parked").
-   - Edit the **CNAME** record with name **www** → value `yourdomain.com`.
+   - Edit the **CNAME** record with name **www** → value `vvindustry.in`.
    - Leave MX (email) records alone.
 3. Under GoDaddy's **Forwarding**, make sure no domain forwarding is turned on.
 
@@ -55,7 +55,7 @@ re-created in Hostinger's DNS Zone Editor, or email will stop. If you have domai
 
 1. DNS changes take from a few minutes up to 24–48 hours (nameserver changes take longer).
    You can check progress at dnschecker.org.
-2. Once `yourdomain.com` opens the site, go to hPanel → **Security → SSL** and install the free SSL
+2. Once `vvindustry.in` opens the site, go to hPanel → **Security → SSL** and install the free SSL
    for the domain (Hostinger often does this automatically).
 3. When SSL shows **Active**, switch on **Force HTTPS** on the same page.
 
